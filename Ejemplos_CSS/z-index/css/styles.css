@@ -1,0 +1,33 @@
+body {
+padding-top: 200px;
+}
+
+div {
+    border: 1px solid;
+    opacity: .9;
+    width: 200px;
+    height: 200px;
+    background: #09f;
+    margin-top: -150px;
+    box-shadow: 0 0 5px #000000dd;
+    position:relative
+}
+
+
+div:first-child {
+    background: #f09;
+    z-index: 1;
+}
+
+
+div:nth-child(2) {
+    background: rgb(4, 17, 118);
+    color: white;
+    z-index: 2;
+}
+
+
+div:last-child {
+    background: rgb(255, 140, 0);
+    z-index: 3;
+}

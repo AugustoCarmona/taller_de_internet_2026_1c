@@ -1,0 +1,67 @@
+body{
+    background-color: lightgray;
+}
+
+.padre {
+    display: flex;
+    
+    /*dirección principal*/
+    /*flex-direction: row;*/
+    /*flex-direction: row-reverse;*/
+    /*flex-direction: column;*/
+    /*flex-direction: column-reverse;*/
+
+    /*dirección y modo de escritura*/
+    /*direction: rtl;*/
+    /*direction: ltr;*/
+    /*writing-mode: vertical-lr;*/
+   
+    border: 1px solid black;
+    width: 150px;
+    height: 500px;
+
+    /*ajustar o no el contenido*/
+    /*flex-wrap: nowrap;*/
+    /*flex-wrap: wrap;*/
+    
+}
+
+
+.hijo {
+    border: 1px solid white;
+    width: 100px;
+    height: 200px;
+    background-color: lightblue;
+
+    /*Configuración por defecto (sin flex ni grid)*/
+    /*display: block;*/
+    /*display: inline;*/
+    /*display: inline-block;*/    
+
+    /*Propiedades para manipular crecimiento o no de elementos*/
+    /*flex-grow: 1; */
+    /*flex-shrink: 1;*/
+    /*flex-basis: 0;*/
+    /*flex-basis: auto;*/
+}
+
+
+/*selector para hijos*/
+.hijo:first-child {
+    background-color: rgb(178, 196, 11);
+    width: 200px;
+    /*orden explícito*/
+    order:1
+
+}
+
+.hijo:nth-child(2) {
+    background-color: rgb(230, 192, 173);
+    order:2
+}
+
+.hijo:last-child {
+    background-color: rgb(9, 185, 244);
+    order:3
+}
+

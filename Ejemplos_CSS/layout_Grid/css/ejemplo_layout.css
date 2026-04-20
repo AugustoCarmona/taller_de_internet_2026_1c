@@ -1,0 +1,102 @@
+/*
+.padre{
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 35px 1fr 50px;
+
+    min-height: 100vh;
+
+    box-sizing: border-box;
+}
+
+.padre header{
+    background-color: #b8b8b8;
+    text-align: center;
+
+    grid-column-start: 1;
+    grid-column-end: -1;
+}
+
+.padre main{
+    background-color: yellow;
+    grid-column: span 2;
+}
+
+.padre footer{
+    background-color: #ff0000;
+    
+    text-align: center;
+
+    grid-column-start: 1;
+    grid-column-end: -1;
+}
+
+.padre aside{
+    background-color: #ff8e2b;
+}
+*/
+
+
+.padre{
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 35px 1fr 50px;
+
+    min-height: 100vh;
+
+    /* ejemplo 1*/
+    grid-template-areas: 
+    "header header header"
+    "aside content content"
+    "footer footer footer";
+
+    /* ejemplo 2
+    grid-template-areas: 
+    "header header aside"
+    "content content content"
+    "footer footer footer";*/
+
+    /* ejemplo 3
+    grid-template-areas: 
+    "header . ."
+    "content content aside"
+    "footer footer footer";*/
+
+}
+
+.padre header{
+    background-color: #b8b8b8;
+    text-align: center;
+    grid-area:header;
+}
+
+.padre main{
+    background-color: yellow;
+    grid-area:content;
+}
+
+.padre footer{
+    background-color: #ff0000;
+    text-align: center;
+    grid-area:footer;
+
+}
+
+.padre aside{
+    background-color: #ff8e2b;
+    grid-area:aside;
+}
+
+
+
+
+
+
+
+
+
+
+
+
