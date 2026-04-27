@@ -10,4 +10,4 @@
 
 
 //con op ternario
-// nombre ? alert("Hola" + nombre): alert("No ingresó nombre ")
+// nombre ? alert("Hola" + nombre): alert("No ingresó nombre ");
