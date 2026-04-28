@@ -9,5 +9,21 @@
 // }
 
 
-//con op ternario
+//Ternario
 // nombre ? alert("Hola" + nombre): alert("No ingresó nombre ");
+
+
+
+// //if/else tradicional
+// let estado;
+// if(activo){
+//     estado = "ON";
+// } else {
+//     estado= "OFF";
+// }
+
+// //Ternario 
+// const estado = activo 
+// ? "ON":
+// "OFF";
+
