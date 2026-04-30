@@ -9,7 +9,7 @@
 // }
 
 
-//Ternario
+//Ternario.
 // nombre ? alert("Hola" + nombre): alert("No ingresó nombre ");
 
 
