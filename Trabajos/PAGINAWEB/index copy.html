@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!-- <link rel="stylesheet" href="CSS/estilo1.css">
+    <link rel="stylesheet" href="CSS/estilo2.css"> -->
+    <link rel="stylesheet" href="CSS/estilo3.css">
+    <!-- ========================= -->
+    <!-- CLASE 1 - TALLER DE HTML  -->
+    <!-- ========================= -->
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Proyecto Personal - Clase 1 HTML</title>
+    <link rel="icon" href="./media/favicon.png" type="image/png" />
+  </head>
+
+  <body>
+    <!--
+    ============================================================
+    DESAFÍO DE LA CLASE 1
+
+    Tu objetivo NO es dejar este archivo igual.
+    Tu objetivo es transformarlo en un sitio sobre algo que te interese.
+
+    Puede ser:
+    - Un hobby (música, gaming, deporte, cocina, cine, autos, etc.)
+    - Un proyecto personal
+    - Tu banda favorita
+    - Tu equipo
+    - Tu emprendimiento
+    - Tu perfil personal
+
+    Regla principal:
+    Cambiá TODO el contenido por algo tuyo.
+    ============================================================
+    -->
+
+    <!-- ===================== -->
+    <!-- HEADER + NAVEGACIÓN   -->
+    <!-- ===================== -->
+    <header>
+      <nav>
+        <!--
+        ACTIVIDAD:
+        1. Cambiá los textos del menú.
+        2. Agregá o quitá secciones.
+        3. Hacé que los links apunten a secciones reales usando #id.
+        -->
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre">El Tenis Argentino</a>
+        <a href="#lista">Top / Ranking</a>
+        <a href="#datos">Informacion de los Tenistas</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <!--
+      ACTIVIDAD:
+      Cambiá este título por el nombre de tu sitio.
+      -->
+      <h1>Blog de Tenis Argentino</h1>
+
+      <!--
+      ACTIVIDAD:
+      Escribí una frase que describa de qué trata tu página.
+      -->
+      <p>Este sitio está dedicado al tenis argentino y comparte información sobre los tenistas, torneos y eventos del deporte.</p>
+
+      <hr />
+    </header>
+
+    <main>
+      <!-- ===================== -->
+      <!-- SECCIÓN INICIO        -->
+      <!-- ===================== -->
+      <section id="inicio">
+        <div class = titulo_1>
+        <h2>Bienvenidos al inicio del Blog de Tenis Argentino</h2>
+      </div>
+        <!--
+        ACTIVIDAD:
+        Presentá el tema de tu sitio.
+        Usá:
+        - <strong> para resaltar
+        - <em> para enfatizar
+        - <mark> para destacar
+        -->
+
+        <p>
+          Este sitio está dedicado a <strong>el tenis argentino</strong>. Acá voy
+          a compartir información, listas y contenido interesante.
+        </p>
+
+        <p>
+          Es un proyecto <em>personal</em> donde puedo practicar HTML y aprender
+          cómo se construye una página web desde cero.
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- ===================== -->
+      <!-- SECCIÓN DESCRIPCIÓN   -->
+      <!-- ===================== -->
+      <section id="sobre">
+        <div class = titulo_2>
+        <h2>Sobre este tema</h2>
+      </div>
+        <!--
+        ACTIVIDAD:
+        Escribí 2 o 3 párrafos explicando:
+        - Por qué te interesa
+        - Desde cuándo
+        - Qué lo hace especial
+        -->
+
+        <p>
+          Soy tenista amateur hace 3 años, este año mi meta es competir en torneos locales. Dado que no creci en un ambiente tenistico, me gustaria comenzar a aprender mas sobre el tenis argentino, sus jugadores, historia y actualidad. Me interesa especialmente el tenis femenino, que ha tenido un gran crecimiento en los últimos años.
+        </p>
+
+        <p>
+        Me comenzo a gustar gracias a mi papá, el me hablaba de Vilas. Siempre me repetia una frase cuando pensaba que no podia hacer algo: " Vilas comenzo jugando con una botella de plastico". 
+        Mas allá de eso, el tenis es un deporte hermoso por donde se lo mire, y todos deberiamos saber mas sobre el. Por eso me interesa compartir lo que voy a ir aprendiendo para rellenar de informacion este sitio.
+        </p>
+      </section>
+
+      <hr />
+
+      <!-- ===================== -->
+      <!-- SECCIÓN LISTAS        -->
+      <!-- ===================== -->
+      <section id="lista">
+        <h2>Mi Top 5</h2>
+
+        <!--
+        ACTIVIDAD:
+        Convertí esta sección en:
+        - Top 5 canciones
+        - Top 5 jugadores
+        - Top 5 películas
+        - Top 5 recetas
+        etc.
+        -->
+
+        <h3>Ranking personal</h3>
+    <ol class="ranking-list">
+        <li>Juan Martin Del Potro</li>
+        <li>Carlos Alcaraz</li>
+        <li>Guillermo Vilas</li>
+        <li>Francisco Cerundolo</li>
+        <li>Jannik Sinner</li>
+    </ol>
+        <!--
+        ACTIVIDAD EXTRA:
+        Agregá una lista no ordenada con características o datos.
+        -->
+        <h2>Características</h2>
+
+    <div class="card">
+        <h3>Nacionalidad</h3>
+        <p>Juan Martin Del Potro: Argentino</p>
+        <p>Carlos Alcaraz: Español</p>
+        <p>Guillermo Vilas: Argentino</p>
+        <p>Francisco Cerundolo: Argentino</p>
+        <p>Jannik Sinner: Italiano</p>
+    </div>
+          <div class="card">
+        <h3>Altura</h3>
+        <p>Juan Martin Del Potro: 1.85 m</p>
+        <p>Carlos Alcaraz: 1.80 m</p>
+        <p>Guillermo Vilas: 1.75 m</p>
+        <p>Francisco Cerundolo: 1.80 m</p>
+        <p>Jannik Sinner: 1.85 m</p>
+    </div>
+          <div class="card">
+        <h3>Mano hábil</h3>
+        <p>Todos: Diestro con revés a dos manos</p>
+    </div>
+          <div class="card">
+        <h3>Títulos destacados</h3>
+        <p>Juan Martin Del Potro: Grand Slam</p>
+        <p>Carlos Alcaraz: Grand Slam</p>
+        <p>Guillermo Vilas: Grand Slam</p>
+        <p>Francisco Cerundolo: Grand Slam</p>
+        <p>Jannik Sinner: Grand Slam</p>
+    </div>
+          <div class="card">
+        <h3>Superficie favorita</h3>
+        <p>Juan Martin Del Potro: Dura</p>
+        <p>Carlos Alcaraz: Dura</p>
+        <p>Guillermo Vilas: Tierra</p>
+        <p>Francisco Cerundolo: Tierra</p>
+        <p>Jannik Sinner: Dura</p>
+    </div>
+</section>
+
+      <hr />
+
+      <!-- ===================== -->
+      <!-- SECCIÓN TABLA         -->
+      <!-- ===================== -->
+      <section id="datos">
+      <div class = titulo_2>
+        <h2>Datos organizados en tabla</h2>
+      </div>
+        <!--
+        ACTIVIDAD:
+        Transformá esta tabla en algo relacionado con tu tema.
+        Cambiá encabezados y contenido.
+        -->
+
+        <table border="1">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Jugador</th>
+              <th>Mano Habil</th>
+              <th>Superficie Favorita</th>
+              <th>Nacionalidad</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Juan Martin Del Potro</td>
+              <td>Diestro con revés a dos manos</td>
+              <td>Dura</td>
+              <td>Argentino</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Guillermo Vilas</td>
+              <td>Diestro con revés a dos manos</td>
+              <td>Tierra</td>
+              <td>Argentino</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Carlos Alcaraz</td>
+              <td>Diestro con revés a dos manos</td>
+              <td>Dura</td>
+              <td>Español</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Francisco Cerundolo</td>
+              <td>Diestro con revés a dos manos</td>
+              <td>Tierra</td>
+              <td>Argentino</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Jannik Sinner</td>
+              <td>Diestro con revés a dos manos</td>
+              <td>Dura</td>
+              <td>Italiano</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <!-- ===================== -->
+      <!-- SECCIÓN MULTIMEDIA    -->
+      <!-- ===================== -->
+      <section id="multimedia">
+        <h2>Multimedia</h2>
+
+        <!--
+        ACTIVIDAD:
+        1. Agregá una imagen relacionada con tu tema.
+        2. Cambiá el texto alternativo (alt).
+        3. Probá cambiar el width.
+        -->
+
+        <h3>Imagen</h3>
+        <img
+          src="https://sololideres.com.ar/storage/b9bbc0a91419ac643ce533be26eadd1e.jpg"
+          alt="Juan Martin Del Potro golpeando la pelota"
+          width="400"
+        />
+        <!--
+        ACTIVIDAD:
+        Agregá un enlace a un sitio real relacionado con tu tema.
+        -->
+
+        <h3>Enlace externo</h3>
+        <p>
+          Más información en este
+          <a href="https://es.wikipedia.org/wiki/Juan_Mart%C3%ADn_del_Potro" target="_blank">
+          enlace
+          </a>
+        </p>
+
+        <!--
+        OPCIONAL:
+        Agregá un video local en la carpeta /assets.
+        -->
+
+        <h3>Video</h3>
+        <iframe 
+          width="400" 
+          height="300"
+          src="https://www.youtube.com/embed/NbegpWJnIRU" 
+          title="YouTube video player" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </section>
+
+      <hr />
+
+      <!-- ===================== -->
+      <!-- SECCIÓN FORMULARIO    -->
+      <!-- ===================== -->
+      <section id="contacto">
+        <h2>Contacto</h2>
+
+        <!--
+        ACTIVIDAD:
+        Adaptá este formulario a tu sitio.
+        Puede ser:
+        - "Recomendame una canción"
+        - "Sugerí una película"
+        - "Dejá tu opinión"
+        -->
+
+        <form action="#" method="post">
+          <label for="nombre">Nombre</label><br />
+          <input type="text" id="nombre" name="nombre" required />
+          <br /><br />
+
+          <label for="email">Email</label><br />
+          <input type="email" id="email" name="email" required />
+          <br /><br />
+
+          <label for="mensaje">Mensaje</label><br />
+          <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+          <br /><br />
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <hr />
+      <!--
+      ACTIVIDAD FINAL:
+      Personalizá el footer con:
+      - Tu nombre
+      - Año
+      - Redes sociales (usando <a>)
+      -->
+      <p>Eugenia María Cuenca - 2026</p>
+    </footer>
+  </body>
+</html>
