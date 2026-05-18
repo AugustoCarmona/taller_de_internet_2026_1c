@@ -20,7 +20,7 @@ Esta guía sirve como un resumen práctico de los fundamentos de HTML5, ideal pa
 9. [Creación de formularios](#9-etiquetas-para-creación-de-formularios)
 10. [Atributos de Input](#10-atributos-de-la-etiqueta-input)
 11. [Tablas](#11-tablas-de-contenido)
-12. [Multimedia o contenido incrustrado](#12-contenido-incrustado)
+12. [Multimedia o contenido incrustado](#12-contenido-incrustado)
 13. [Metaetiquetas](#13-metaetiquetas)
 14. [Accesibilidad Web (A11y)](#14-accesibilidad-web-a11y)
 
@@ -190,4 +190,3 @@ El comportamiento del `<input>` cambia según su atributo `type`:
 * **Semántica:** Priorizar siempre el uso de etiquetas semánticas sobre los simples `<div>`.
 * **Jerarquía:** Usar un solo `<h1>` por página y seguir un orden lógico (`h2`, luego `h3`).
 * **Vinculación:** Usar el atributo `for` en el `<label>` coincidiendo con el `id` del `<input>`.
-

@@ -1,0 +1,54 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f7f8fb;
+  color: #1f2933;
+  font-family: Arial, sans-serif;
+}
+
+.barra {
+  align-items: center;
+  background-color: #283044;
+  color: white;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.barra h1 {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+.barra nav {
+  display: flex;
+  gap: 12px;
+}
+
+.barra a {
+  color: white;
+}
+
+.grilla {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  padding: 24px;
+}
+
+.grilla article {
+  background-color: white;
+  border: 1px solid #d8dee7;
+  padding: 18px;
+}
+
+@media (max-width: 620px) {
+  .barra {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

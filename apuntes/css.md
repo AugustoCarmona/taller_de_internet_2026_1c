@@ -72,7 +72,7 @@ Los selectores permiten aplicar estilos con precisión, desde afectar a todo el 
 | **`.clase`** | **De Clase:** Selecciona elementos con ese atributo `class`. | `.destacado { color: gold; }` |
 | **`#id`** | **De ID:** Selecciona el elemento único con ese `id`. | `#main-nav { background: #333; }` |
 | **`s1 s2`** | **Descendiente:** Selecciona `s2` si está dentro de `s1`. | `div p { font-style: italic; }` |
-| **`.c1.c2`** | **Multiclase:** Elementos que tienen AMBAS clases. | `.btn.sucess { color: green; }` |
+| **`.c1.c2`** | **Multiclase:** Elementos que tienen AMBAS clases. | `.btn.success { color: green; }` |
 | **`s1.c1`** | **Elemento con Clase:** El elemento `s1` que tenga la clase `c1`. | `img.avatar { border-radius: 50%; }` |
 | **`s1, s2`** | **Agrupación:** Aplica el mismo estilo a varios selectores. | `h1, h2, h3 { margin-bottom: 10px; }` |
 | **`s1 > s2`** | **Hijo Directo:** `s2` debe ser hijo inmediato de `s1`. | `ul > li { list-style: none; }` |

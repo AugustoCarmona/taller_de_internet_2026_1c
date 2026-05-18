@@ -1,7 +1,7 @@
 # CSS – Estilos Iniciales
 
 ## Descripción
-En este trabajo práctico se parte del archivo `index.html` previamente desarrollado y se aplican tres hojas de estilo diferentes:
+En este trabajo práctico se parte del archivo `index.html` previamente desarrollado en la práctica de HTML y se aplican tres hojas de estilo diferentes:
 
 - `estilo1.css` (académico / institucional)
 - `estilo2.css` (dark mode)
@@ -21,23 +21,20 @@ Aplicar estilos CSS básicos para:
 
 ## Estructura del proyecto
 
-```
-
-/CSS
+```txt
+estilos-iniciales/
+├── index.html
 ├── estilo1.css
 ├── estilo2.css
 └── estilo3.css
-
-index.html
-
-````
+```
 
 ---
 
 ## Preparación
 
-1. Crear la carpeta `CSS` dentro del repositorio.
-2. Crear los archivos:
+1. Copiar el HTML de la práctica [Proyecto personal](../../../01-html/practicas/proyecto-personal/) dentro de esta carpeta como `index.html`.
+2. Crear los archivos CSS:
    - `estilo1.css`
    - `estilo2.css`
    - `estilo3.css`
@@ -45,7 +42,7 @@ index.html
 4. Vincular cada CSS desde el `<head>`:
 
 ```html
-<link rel="stylesheet" href="CSS/estilo1.css">
+<link rel="stylesheet" href="./estilo1.css">
 ````
 
 ---
@@ -210,4 +207,3 @@ Ejemplos sugeridos:
 
 * Diseño personalizado
 * Uso creativo de CSS
-

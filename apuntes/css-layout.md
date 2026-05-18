@@ -191,7 +191,7 @@ div:last-child {
 
 ---
 
-## 3. display:fex: Flexbox, diseño UNIDIMENSIONAL <a name="flexbox"></a>
+## 3. display:flex: Flexbox, diseño UNIDIMENSIONAL <a name="flexbox"></a>
 
 Flexbox organiza elementos en un solo eje (fila o columna). Se activa con `display: flex;` en el contenedor padre.
 
@@ -413,4 +413,3 @@ ejemplo CSS para media query
   border: 1px solid #999;
 }
 ```
-

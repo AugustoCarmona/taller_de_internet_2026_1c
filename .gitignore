@@ -1,4 +1,6 @@
-/js
+.DS_Store
+
+# Archivos sueltos usados durante preparacion local
 css_inicial.md
 css_intermedio.md
 codigo_seguro.py

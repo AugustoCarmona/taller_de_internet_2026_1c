@@ -42,7 +42,6 @@ Se vincula el script en el final del `<body>` utilizando la etiqueta `<script>`:
 <head>
     <meta charset="UTF-8">
     <title>Mi Proyecto</title>
-    <script src="js/main.js"></script>
 </head>
 <body>
     <h1>Hola Mundo</h1>
