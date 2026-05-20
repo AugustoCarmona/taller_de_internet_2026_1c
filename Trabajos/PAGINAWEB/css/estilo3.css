@@ -1,0 +1,137 @@
+body {
+    font-family: Verdana, sans-serif;
+    color: #e962c1;
+    background-color: #f8c0f8;
+}
+h1 {
+    color: #ff69b4;
+    text-align: center;
+}
+.titulo_1 {
+    color: #ae325a;
+    margin-top: 30px;
+
+}
+.titulo_2 {
+    color: #ff69b4;
+    margin-top: 30px;
+}
+#main-title {
+    color: #ff69b4;
+    font-size: 2.5em;
+    text-align: center;
+}
+.main-container {
+  width: 80%;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: #FFFFFF;
+}
+nav {
+    background-color: #ff69b4;
+    padding: 10px;
+    text-align: center;
+}
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ff69b4;
+}
+#inicio {
+    background-color: #ff69b4;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+a {
+    color: #6b284e;
+    text-decoration: none;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+    border: 3px solid white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+section#contacto {
+    min-height: 150px;
+    border-bottom: 1px solid #ff69b4;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+}
+video {
+    max-width: 100%;
+    height: auto;
+}
+.ranking-box {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.45);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+.card {
+    background: white;
+    padding: 18px 22px;
+    margin-bottom: 20px;
+    border-left: 6px solid #ff66a3;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.card h3 {
+    margin-top: 0;
+    color: #ff69b4;
+}
+.card p {
+    margin: 6px 0;
+    font-size: 18px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+th {
+    background: #ff66a3;
+    color: white;
+    font-size: 18px;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #f3c1d8;
+    color: #5a2a47;
+}
+
+tr:nth-child(even) {
+    background: #fff0f6;
+}
+
+tr:hover {
+    background: #ffd9e8;
+    transition: 0.3s;
+}
+p {
+    line-height: 1.6;
+    color: #5a2a47;
+    font-size: 18px;
+}
