@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Proyecto Personal - Clase 1 HTML</title>
+    <link rel="icon" href="./media/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="css2/styles.css">
+  </head>
+
+  <body>
+    <header>
+       <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre">Sobre el tema</a>
+        <a href="#lista">Top / Ranking</a>
+        <a href="#datos">Datos</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <h1><b>FERRARI<b></h1>
+      <p>Un sitio dedicado a la apreciación del arte automotriz</p>
+
+      <hr />
+
+    </header>
+    <main>
+      <section id="inicio">
+        <h2>Bienvenidos</h2>
+        <p>
+          Este sitio está dedicado a <strong>la historia de Ferrari</strong>. Acá voy
+          a compartir información, listas y contenido interesante.
+        </p>
+
+        <p>
+          Es un proyecto <em>personal</em> donde se expresa la pasión por este estilo de vida.
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="sobre">
+        <h2>Sobre este tema</h2>
+        <p>
+          Ferrari es mucho más que una marca de autos: es un símbolo universal de lujo, velocidad, diseño y pasión italiana.
+        <p>
+          Cada Ferrari representa una combinación única de ingeniería de alto nivel, estética incomparable y 
+          una herencia histórica que lo convierte en una pieza de deseo para fanáticos, coleccionistas y amantes del automovilismo de todo el mundo.
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="lista">
+        <h2>Mi Top 5</h2>
+
+        <h3>SUS MEJORES MÁQUINAS</h3>
+        <ol>
+          <li>Ferrari 250 GTO (1962-64)</li>
+          <li>Ferrari F40(1987-92)</li>
+          <li>Ferrari 275 GTB/4 (1966-68)</li>
+          <li>Ferrari 288 GTO (1984-85)</li>
+          <li>Ferrari 365 GTB/4 Daytona (1968-73)</li>
+        </ol>
+
+        <h3>Características</h3>
+        <ul>
+          <li>Exclusividad absoluta
+            <br>Producidos en cantidades muy limitadas, estos Ferrari representan el máximo nivel de rareza y deseo dentro del mundo del coleccionismo.
+          </li>
+          <li>Diseño legendario
+            <br>Cada modelo combina elegancia, agresividad y una identidad visual única que lo convirtió en un ícono atemporal. </br>
+          </li>
+          <li>Herencia de competición
+            <br>Inspirados por la experiencia de Ferrari en las pistas, estos autos transmiten velocidad, ingeniería y pura pasión automovilística.
+          </li>
+        </ul>
+      </section>
+
+      <hr />
+
+      <section id="datos">
+        <h2>Datos organizados en tabla</h2>
+
+        <table border="1">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>MODELO</th>
+              <th>Exclusividad</th>
+              <th>Valor histórico</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Ferrari 250 GTO</td>
+              <td>Extremadamente raro</td>
+              <td>El más importante para coleccionistas</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Ferrari F40</td>
+              <td>Muy exclusivo</td>
+              <td>Último Ferrari aprobado por Enzo</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Ferrari 275 GTB/4</td>
+              <td>Muy buscado</td>
+              <td>Referencia del gran turismo clásico</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Ferrari 288 GTO</td>
+              <td>Producción limitada</td>
+              <td>Inicio de los superdeportivos modernos Ferrari</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td>Ferrari Daytona</td>
+              <td>Muy valorado</td>
+              <td>Símbolo de la era dorada de Ferrari</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <hr />
+
+      <section id="multimedia">
+        <h2>Multimedia</h2>
+
+        <h3>Imagen</h3>
+        <img
+          src="img/FERRARI.PNG"
+          alt="Autos icónicos de Ferrari"
+          width="400"
+        />
+
+        <h3>Enlace externo</h3>
+        <p>
+          Más información en
+          <a href="https://www.instagram.com/delfiiboglic___?igsh=MTBsMHdnN2NwYzZicA%3D%3D&utm_source=qr" target="_blank">
+            este enlace
+          </a>
+        </p>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+
+        <form action="#" method="post">
+          <label for="nombre">Nombre</label><br />
+          <input type="text" id="nombre" name="nombre" required />
+          <br /><br />
+
+          <label for="email">Email</label><br />
+          <input type="email" id="email" name="email" required />
+          <br /><br />
+
+          <label for="mensaje">Mensaje</label><br />
+          <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+          <br /><br />
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <hr />
+      <p>Creado por Delfina Boglic - 2026</p>
+    </footer>
+  </body>
+</html>
+
